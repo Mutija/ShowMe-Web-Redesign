@@ -1,0 +1,134 @@
+.about-hero {
+  padding: 72px 0 52px;
+}
+
+.about-hero h1 {
+  font-size: clamp(2.3rem, 4.2vw, 3.35rem);
+  font-weight: 800;
+  letter-spacing: -0.035em;
+  line-height: 1.1;
+  margin-bottom: 24px;
+}
+
+.about-lead-text {
+  max-width: 760px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  font-size: 1.06rem;
+  color: var(--text-muted);
+}
+
+.anchor-pills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 34px;
+}
+
+.pill-tab {
+  background: var(--bg-mint);
+  color: var(--primary);
+  font-size: 0.88rem;
+  font-weight: 600;
+  padding: 9px 18px;
+  border-radius: var(--radius-pill);
+  border: 1px solid transparent;
+  transition: all 0.2s ease;
+}
+
+.pill-tab:hover {
+  background: var(--primary);
+  color: #ffffff;
+}
+
+/* Alternating Feature Rows */
+.about-details {
+  padding: 36px 0 72px;
+}
+
+.details-stack {
+  display: flex;
+  flex-direction: column;
+  gap: 72px;
+}
+
+.detail-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: center;
+  gap: 52px;
+  scroll-margin-top: 100px;
+}
+
+.detail-row.reverse .detail-media {
+  order: 2;
+}
+
+.detail-row.reverse .detail-content {
+  order: 1;
+}
+
+.detail-media {
+  height: 330px;
+  border-radius: var(--radius-lg);
+  background: linear-gradient(135deg, var(--bg-mint), var(--bg-mint-strong));
+  border: 1px solid var(--border-light);
+  overflow: hidden;
+  box-shadow: var(--shadow-sm);
+}
+
+.detail-media img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.detail-badge {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  background: var(--bg-mint);
+  color: var(--primary);
+  font-weight: 800;
+  font-size: 0.94rem;
+  margin-bottom: 18px;
+}
+
+.detail-content h2 {
+  font-size: clamp(1.6rem, 2.8vw, 2.15rem);
+  font-weight: 800;
+  letter-spacing: -0.025em;
+  margin-bottom: 12px;
+}
+
+.detail-lead {
+  font-size: 1.04rem;
+  font-weight: 600;
+  color: var(--text-main);
+  margin-bottom: 12px;
+}
+
+.detail-content p:last-child {
+  color: var(--text-muted);
+  font-size: 0.98rem;
+}
+
+@media (max-width: 860px) {
+  .detail-row {
+    grid-template-columns: 1fr;
+    gap: 28px;
+  }
+
+  .detail-row.reverse .detail-media,
+  .detail-row.reverse .detail-content {
+    order: unset;
+  }
+
+  .detail-media {
+    height: 250px;
+  }
+}

@@ -1,0 +1,436 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ShowMe — Where signs are louder than words</title>
+  <link rel="stylesheet" href="global.css" />
+  <link rel="stylesheet" href="index.css" />
+</head>
+<body>
+
+  <!-- Header -->
+  <header class="site-header">
+    <div class="container navbar">
+      <a href="index.html" class="brand-logo">ShowMe<span>.</span></a>
+
+      <nav class="nav-links" id="navLinks" aria-label="Primary Navigation">
+        <a href="#how-it-works">How it works</a>
+        <a href="about.html">About</a>
+        <a href="#features">Features</a>
+        <a href="#usage">Usage</a>
+        <a href="#achievements">Achievements</a>
+        <a href="#team">Team</a>
+      </nav>
+
+      <div class="nav-actions">
+        <a href="reserve.html" class="btn btn-primary nav-cta">Reserve your place</a>
+        <button class="menu-toggle" id="menuToggle" aria-label="Toggle Menu" aria-expanded="false">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <line x1="3" y1="6" x2="21" y2="6"></line>
+            <line x1="3" y1="12" x2="21" y2="12"></line>
+            <line x1="3" y1="18" x2="21" y2="18"></line>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section class="hero-section">
+      <div class="container hero-grid">
+        <div class="hero-content">
+
+          <h1>Where signs are louder than words.</h1>
+          <p class="hero-description">
+            Connect effortlessly on video calls powered by real-time AI sign language recognition and instant speech captions for inclusive everyday conversations.
+          </p>
+
+          <div class="hero-buttons">
+            <a href="reserve.html" class="btn btn-primary">Reserve your place</a>
+            <a href="#how-it-works" class="btn btn-ghost">Learn more &rarr;</a>
+          </div>
+
+          <div class="hero-socials">
+            <span>Follow us</span>
+            <div class="social-icons">
+              <a href="#" aria-label="Instagram" class="social-circle">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <rect x="2" y="2" width="20" height="20" rx="5"></rect>
+                  <circle cx="12" cy="12" r="4"></circle>
+                  <circle cx="17.5" cy="6.5" r="1"></circle>
+                </svg>
+              </a>
+              <a href="#" aria-label="TikTok" class="social-circle">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M9 12a4 4 0 1 0 4 4V4a5 5 0 0 0 5 5"></path>
+                </svg>
+              </a>
+              <a href="#" aria-label="YouTube" class="social-circle">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <rect x="2" y="5" width="20" height="14" rx="4"></rect>
+                  <polygon points="10 9 15 12 10 15 10 9"></polygon>
+                </svg>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Video Call UI Mockup -->
+
+          <div class="call-window">
+            <div class="call-topbar">
+              <div class="call-title">
+                <span class="status-green"></span>
+                ShowMe call
+              </div>
+              <div class="live-timer" id="callTimer">LIVE 04:12</div>
+            </div>
+
+            <div class="call-stage">
+              <img src="assets/hero-signer.jpg" alt="Person communicating in sign language during a video call" onerror="this.style.display='none'" />
+              <div class="stage-fallback">
+                <svg width="54" height="54" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6">
+                  <path d="M18 11V6a2 2 0 0 0-4 0v5"></path>
+                  <path d="M14 10V4a2 2 0 0 0-4 0v6"></path>
+                  <path d="M10 10.5V6a2 2 0 0 0-4 0v8"></path>
+                  <path d="M18 8a2 2 0 1 1 4 0v6a8 8 0 0 1-8 8h-2c-2.8 0-4.5-.86-5.99-2.34l-3.6-3.6a2 2 0 0 1 2.83-2.82L7 15"></path>
+                </svg>
+                <span>AI Sign Recognition Active</span>
+              </div>
+
+              <div class="translation-overlay">
+                <div class="translation-meta">
+                  <span>Sign language &rarr; Text</span>
+                  <span class="meta-label">TRANSLATED LIVE</span>
+                </div>
+                <p class="translated-phrase" id="liveCaption">Hi! Nice to meet you.</p>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- How It Works -->
+    <section class="how-section" id="how-it-works">
+      <div class="container">
+        <span class="eyebrow">How it works</span>
+        <h2 class="section-title">A video call where everyone understands each other.</h2>
+
+        <div class="steps-grid">
+          <article class="step-card">
+            <span class="step-number">01</span>
+            <h3>Start a video call</h3>
+            <p>Launch a session in seconds using only your standard webcam—no specialized sensors or external interpreters required.</p>
+          </article>
+
+          <article class="step-card">
+            <span class="step-number">02</span>
+            <h3>Sign naturally</h3>
+            <p>ShowMe’s computer vision models analyze hand movements and expressions directly from the live video feed.</p>
+          </article>
+
+          <article class="step-card">
+            <span class="step-number">03</span>
+            <h3>Everyone reads along</h3>
+            <p>Signed gestures appear as readable captions while spoken audio is transcribed simultaneously for both participants.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Features Grid -->
+    <section class="features-section" id="features">
+      <div class="container">
+        <span class="eyebrow">Features</span>
+        <h2 class="section-title">Explore all that ShowMe has to offer.</h2>
+        <p class="section-subtitle">
+          Built to make digital meetings, classrooms, and personal chats accessible without friction.
+        </p>
+
+        <div class="features-grid">
+          <article class="feature-card">
+            <div class="icon-box">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <polygon points="23 7 16 12 23 17 23 7"></polygon>
+                <rect x="1" y="5" width="15" height="14" rx="2"></rect>
+              </svg>
+            </div>
+            <h3>Real-time communication</h3>
+            <p>Low-latency video calling engineered so conversations flow naturally without awkward pauses.</p>
+            <a href="about.html#feature-01" class="card-link">Learn more &rarr;</a>
+          </article>
+
+          <article class="feature-card">
+            <div class="icon-box">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M18 11V6a2 2 0 0 0-4 0v5"></path>
+                <path d="M14 10V4a2 2 0 0 0-4 0v6"></path>
+                <path d="M10 10.5V6a2 2 0 0 0-4 0v8"></path>
+                <path d="M18 8a2 2 0 1 1 4 0v6a8 8 0 0 1-8 8h-2c-2.8 0-4.5-.86-5.99-2.34l-3.6-3.6a2 2 0 0 1 2.83-2.82L7 15"></path>
+              </svg>
+            </div>
+            <h3>Sign language translation</h3>
+            <p>Instant translation of sign language gestures into clear on-screen text for every participant.</p>
+            <a href="about.html#feature-02" class="card-link">Learn more &rarr;</a>
+          </article>
+
+          <article class="feature-card">
+            <div class="icon-box">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M12 1a3 3 0 0 0-3 3v8a3 3 0 0 0 6 0V4a3 3 0 0 0-3-3z"></path>
+                <path d="M19 10v2a7 7 0 0 1-14 0v-2"></path>
+                <line x1="12" y1="19" x2="12" y2="23"></line>
+              </svg>
+            </div>
+            <h3>Speech transcription</h3>
+            <p>Automatic live captions convert spoken dialogue into text so deaf and hard-of-hearing users never miss a word.</p>
+            <a href="about.html#feature-03" class="card-link">Learn more &rarr;</a>
+          </article>
+
+          <article class="feature-card">
+            <div class="icon-box">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <circle cx="12" cy="12" r="10"></circle>
+                <line x1="2" y1="12" x2="22" y2="12"></line>
+                <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path>
+              </svg>
+            </div>
+            <h3>Wide applicability</h3>
+            <p>Designed for both sign language users and hearing peers across workplaces, schools, and daily life.</p>
+            <a href="about.html#feature-04" class="card-link">Learn more &rarr;</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Usage Industries -->
+    <section class="usage-section" id="usage">
+      <div class="container">
+        <div class="usage-header">
+          <span class="eyebrow">Usage</span>
+          <h2 class="section-title">Empowering businesses and communities across industries.</h2>
+          <p class="section-subtitle">
+            Streamlining two-way communication in classrooms, clinics, public institutions, and corporate teams.
+          </p>
+        </div>
+
+        <div class="usage-grid">
+          <div class="usage-card">
+            <div class="icon-box">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M22 10v6M2 10l10-5 10 5-10 5z"></path>
+                <path d="M6 12v5c3 3 9 3 12 0v-5"></path>
+              </svg>
+            </div>
+            <h3>Education</h3>
+          </div>
+
+          <div class="usage-card">
+            <div class="icon-box">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M22 12h-4l-3 9L9 3l-3 9H2"></path>
+              </svg>
+            </div>
+            <h3>Healthcare</h3>
+          </div>
+
+          <div class="usage-card">
+            <div class="icon-box">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <line x1="3" y1="22" x2="21" y2="22"></line>
+                <line x1="6" y1="18" x2="6" y2="11"></line>
+                <line x1="10" y1="18" x2="10" y2="11"></line>
+                <line x1="14" y1="18" x2="14" y2="11"></line>
+                <line x1="18" y1="18" x2="18" y2="11"></line>
+                <polygon points="12 2 20 7 4 7"></polygon>
+              </svg>
+            </div>
+            <h3>Government</h3>
+          </div>
+
+          <div class="usage-card">
+            <div class="icon-box">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M2 20a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V8l-7 5V8l-7 5V4a2 2 0 0 0-2-2H4a2 2 0 0 0-2 2Z"></path>
+              </svg>
+            </div>
+            <h3>Manufacturing</h3>
+          </div>
+
+          <div class="usage-card">
+            <div class="icon-box">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"></path>
+                <line x1="3" y1="6" x2="21" y2="6"></line>
+                <path d="M16 10a4 4 0 0 1-8 0"></path>
+              </svg>
+            </div>
+            <h3>Retail</h3>
+          </div>
+
+          <div class="usage-card">
+            <div class="icon-box">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <rect x="2" y="5" width="20" height="14" rx="2"></rect>
+                <line x1="2" y1="10" x2="22" y2="10"></line>
+              </svg>
+            </div>
+            <h3>Financial services</h3>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Achievements -->
+    <section class="achievements-section" id="achievements">
+      <div class="container">
+        <span class="eyebrow">Achievements</span>
+        <h2 class="section-title">Recognised for real impact.</h2>
+        <p class="section-subtitle">
+          National student innovation awards validating our mission to remove communication barriers.
+        </p>
+
+        <div class="achievements-grid">
+          <article class="award-card">
+            <div class="award-media">
+              <img src="assets/award-ideja-godine.jpg" alt="ShowMe team winning Ideja Godine 2024" onerror="this.style.display='none'" />
+            </div>
+            <div class="award-body">
+              <span class="award-pill">1st place</span>
+              <h3>Ideja Godine 2024</h3>
+              <p>Idea of the Year</p>
+            </div>
+          </article>
+
+          <article class="award-card">
+            <div class="award-media">
+              <img src="assets/award-incubator.jpg" alt="ShowMe winning 1st place at Digital Innovation Incubator" onerror="this.style.display='none'" />
+            </div>
+            <div class="award-body">
+              <span class="award-pill">1st place</span>
+              <h3>Digital Innovation Incubator</h3>
+              <p>Top 15 projects 2024 &mdash; students</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Team -->
+    <section class="team-section" id="team">
+      <div class="container">
+        <span class="eyebrow">Team</span>
+        <h2 class="section-title">Who we are</h2>
+        <p class="section-subtitle">
+          Meet the mentor and developers building accessible AI communication tools.
+        </p>
+
+        <div class="team-grid">
+          <article class="team-card">
+            <div class="team-photo">
+              <img src="assets/team-marin.jpg" alt="Marin Ivandić" onerror="this.style.display='none'" />
+            </div>
+            <div class="team-info">
+              <div>
+                <h3>Marin Ivandić</h3>
+                <span>Mentor</span>
+              </div>
+              <a href="#" aria-label="Marin Ivandić LinkedIn" class="linkedin-btn">in</a>
+            </div>
+          </article>
+
+          <article class="team-card">
+            <div class="team-photo">
+              <img src="assets/team-ivan.jpg" alt="Ivan Stepinac" onerror="this.style.display='none'" />
+            </div>
+            <div class="team-info">
+              <div>
+                <h3>Ivan Stepinac</h3>
+                <span>Developer</span>
+              </div>
+              <a href="#" aria-label="Ivan Stepinac LinkedIn" class="linkedin-btn">in</a>
+            </div>
+          </article>
+
+          <article class="team-card">
+            <div class="team-photo">
+              <img src="assets/team-mihael.jpg" alt="Mihael Purar" onerror="this.style.display='none'" />
+            </div>
+            <div class="team-info">
+              <div>
+                <h3>Mihael Purar</h3>
+                <span>Developer</span>
+              </div>
+              <a href="#" aria-label="Mihael Purar LinkedIn" class="linkedin-btn">in</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Bottom CTA Banner -->
+    <section class="cta-banner-section">
+      <div class="container">
+        <div class="cta-banner">
+          <h2>Looks like you’ve reached the end. Ready to start the conversation?</h2>
+          <p>Reserve your spot on the waitlist and be the first to know when ShowMe launches.</p>
+          <a href="reserve.html" class="btn btn-white">Reserve your place</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="index.html" class="brand-logo">ShowMe<span>.</span></a>
+          <p>Where signs are louder than words.</p>
+        </div>
+
+        <div class="footer-col">
+          <h4>Quick links</h4>
+          <ul>
+            <li><a href="about.html">About</a></li>
+            <li><a href="#features">Features</a></li>
+            <li><a href="#usage">Usage</a></li>
+            <li><a href="#achievements">Achievements</a></li>
+            <li><a href="#team">Team</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Features</h4>
+          <ul>
+            <li><a href="about.html#feature-01">Real-time communication</a></li>
+            <li><a href="about.html#feature-02">Sign language translation</a></li>
+            <li><a href="about.html#feature-03">Transcription</a></li>
+            <li><a href="about.html#feature-04">Wide applicability</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Follow</h4>
+          <ul>
+            <li><a href="#">Instagram</a></li>
+            <li><a href="#">TikTok</a></li>
+            <li><a href="#">YouTube</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>&copy; 2026 ShowMe. All rights reserved.</span>
+        <span>Built for inclusive communication.</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="main.js"></script>
+</body>
+</html>

@@ -1,0 +1,196 @@
+.reserve-main {
+  padding: 44px 0 88px;
+}
+
+.back-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: var(--text-muted);
+  margin-bottom: 36px;
+  transition: color 0.2s ease;
+}
+
+.back-link:hover {
+  color: var(--primary);
+}
+
+.reserve-grid {
+  display: grid;
+  grid-template-columns: 1.1fr 0.9fr;
+  align-items: start;
+  gap: 56px;
+}
+
+.early-badge {
+  display: inline-block;
+  background: var(--bg-mint);
+  color: var(--primary);
+  font-size: 0.8rem;
+  font-weight: 700;
+  padding: 6px 14px;
+  border-radius: var(--radius-pill);
+  margin-bottom: 18px;
+}
+
+.reserve-form-col h1 {
+  font-size: clamp(2.2rem, 4vw, 3.1rem);
+  font-weight: 800;
+  letter-spacing: -0.035em;
+  line-height: 1.1;
+  margin-bottom: 16px;
+}
+
+.reserve-subtitle {
+  font-size: 1.05rem;
+  color: var(--text-muted);
+  max-width: 480px;
+  margin-bottom: 32px;
+}
+
+.waitlist-form {
+  display: flex;
+  flex-direction: column;
+  max-width: 440px;
+}
+
+.waitlist-form label {
+  font-size: 0.88rem;
+  font-weight: 700;
+  margin-bottom: 8px;
+}
+
+.waitlist-form input {
+  font-family: inherit;
+  font-size: 0.98rem;
+  padding: 14px 16px;
+  border-radius: var(--radius-sm);
+  border: 1.5px solid var(--border-light);
+  background: var(--bg-surface);
+  color: var(--text-main);
+  outline: none;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.waitlist-form input:focus {
+  border-color: var(--primary);
+  box-shadow: 0 0 0 4px rgba(23, 89, 65, 0.1);
+}
+
+.privacy-note {
+  font-size: 0.82rem;
+  color: var(--text-muted);
+  margin-top: 8px;
+  margin-bottom: 22px;
+}
+
+.submit-btn {
+  width: 100%;
+  padding: 15px 24px;
+  font-size: 1rem;
+}
+
+.form-feedback {
+  margin-top: 14px;
+  font-size: 0.9rem;
+  font-weight: 600;
+  min-height: 22px;
+}
+
+.form-feedback.success {
+  color: var(--primary);
+}
+
+.form-feedback.error {
+  color: #dc2626;
+}
+
+/* Perks Card */
+.perks-card {
+  background: var(--bg-surface);
+  border: 1px solid var(--border-light);
+  border-radius: var(--radius-lg);
+  padding: 36px 32px;
+  box-shadow: var(--shadow-sm);
+}
+
+.perks-card h2 {
+  font-size: 1.3rem;
+  font-weight: 800;
+  margin-bottom: 26px;
+}
+
+.perks-list {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.perk-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 16px;
+}
+
+.perk-icon {
+  width: 42px;
+  height: 42px;
+  border-radius: 12px;
+  background: var(--bg-mint);
+  color: var(--primary);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.perk-item h3 {
+  font-size: 1rem;
+  font-weight: 700;
+  margin-bottom: 4px;
+}
+
+.perk-item p {
+  font-size: 0.9rem;
+  color: var(--text-muted);
+}
+
+/* Compact Footer */
+.compact-footer {
+  margin-top: auto;
+  border-top: 1px solid var(--border-light);
+  background: var(--bg-surface);
+  padding: 24px 0;
+  font-size: 0.88rem;
+  color: var(--text-muted);
+}
+
+.compact-footer-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+}
+
+.compact-socials {
+  display: flex;
+  gap: 20px;
+}
+
+.compact-socials a:hover {
+  color: var(--primary);
+}
+
+@media (max-width: 860px) {
+  .reserve-grid {
+    grid-template-columns: 1fr;
+    gap: 40px;
+  }
+
+  .compact-footer-inner {
+    flex-direction: column;
+    text-align: center;
+  }
+}
